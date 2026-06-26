@@ -179,18 +179,6 @@ Interests:
 
 </p>
 
----
-
-<div align="center">
-
-## 💡 Quote Of The Day
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
 <div align="center">
 
 ### ⭐ "Learn • Build • Contribute • Repeat"
